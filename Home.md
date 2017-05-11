@@ -1,5 +1,5 @@
 # Incognito : Secure Chat Application
-
+<a href="https://www.youtube.com/watch?v=XqBZ29ZDbxQ">Demo Video</a>
 ## Introduction
 Incognito is an end to end secure chat application developed for CECS 579 Information Security Course at CSU Long Beach.
 Developers : Suyash Deshmukh & Samruddhi Kalyankar
