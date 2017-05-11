@@ -1,4 +1,3 @@
-# Modules
 **1. One to One Chat :**
 * This module uses Pretty Good Privacy (PGP) technique for message exchange.
 * Client passes the message to PGP module which returns the encrypted message to the client.
